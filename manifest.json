@@ -1,0 +1,41 @@
+{
+  "id": "/",
+  "name": "Anvillion \u2014 Forge the Word",
+  "short_name": "Anvillion",
+  "description": "Heat the forge from Ice Cold (0\u00b0) to Forged (100\u00b0). Guess secret words and traits in Daily Word, Daily Quickplay, Forge Rush, 10 Categories, and MoltenTrials Multiplayer.",
+  "start_url": "/?source=pwa",
+  "scope": "/",
+  "display": "standalone",
+  "display_override": [
+    "standalone",
+    "minimal-ui"
+  ],
+  "orientation": "any",
+  "background_color": "#14080a",
+  "theme_color": "#14080a",
+  "categories": [
+    "games",
+    "word",
+    "puzzle"
+  ],
+  "icons": [
+    {
+      "src": "/assets/icon-192.png?v=161939",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/assets/icon-512.png?v=161939",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/assets/icon-maskable-512.png?v=161939",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

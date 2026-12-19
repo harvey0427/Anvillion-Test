@@ -1,0 +1,38 @@
+{
+  "signature": "788d24ef6dc16bdfa0ae625ab26daa48",
+  "model": "glove-wiki-gigaword-100",
+  "remove_components": 2,
+  "expansion_targets": 1263,
+  "expansion_words_kept": 7292,
+  "vocab_size": 43940,
+  "dim": 100,
+  "pre_svd_top5": [
+    245.5879,
+    201.7304,
+    174.5278,
+    170.7395,
+    162.6641
+  ],
+  "pre_var_top5": [
+    5.24,
+    3.54,
+    2.65,
+    2.53,
+    2.3
+  ],
+  "removed_var_pct": 8.78,
+  "post_svd_top5": [
+    36.3794,
+    35.7583,
+    33.6156,
+    31.9124,
+    29.6971
+  ],
+  "post_var_top5": [
+    3.01,
+    2.91,
+    2.57,
+    2.32,
+    2.01
+  ]
+}
